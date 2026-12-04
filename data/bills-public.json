@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-03T13:48:59.477Z",
+ "updated": "2026-12-04T19:52:49.891Z",
  "watched": 111,
  "bills": [
+  {
+   "number": "HB 4967",
+   "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4967&GAID=18&GA=104&DocTypeID=HB&SessionID=114",
+   "title": "CIVIL RIGHTS-DISABILITY",
+   "summary": "Prohibits an otherwise qualified individual with a disability, as defined by the Environmental Barriers Act, from being excluded from participation in, be denied the benefits of, or be subjected to discrimination solely by reason of the individual's disability under any of the following: (i) any program or activity operating inside Illinois and receiving federal financial assistance; (ii) any program or activity receiving federal financial assistance that passes through or is administered by State, county, or local government; (iii) any activity regulated by the State that receives federal...",
+   "status": "Waiting in the House Rules Committee",
+   "date": "2026-12-03",
+   "action": "Added Co-Sponsor Rep. Nicolle Grasse"
+  },
   {
    "number": "HB 5491",
    "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5491&GAID=18&GA=104&DocTypeID=HB&SessionID=114",
@@ -10,15 +19,6 @@
    "status": "Passed both houses",
    "date": "2026-12-02",
    "action": "Passed Both Houses"
-  },
-  {
-   "number": "HB 4967",
-   "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4967&GAID=18&GA=104&DocTypeID=HB&SessionID=114",
-   "title": "CIVIL RIGHTS-DISABILITY",
-   "summary": "Prohibits an otherwise qualified individual with a disability, as defined by the Environmental Barriers Act, from being excluded from participation in, be denied the benefits of, or be subjected to discrimination solely by reason of the individual's disability under any of the following: (i) any program or activity operating inside Illinois and receiving federal financial assistance; (ii) any program or activity receiving federal financial assistance that passes through or is administered by State, county, or local government; (iii) any activity regulated by the State that receives federal...",
-   "status": "Waiting in the House Rules Committee",
-   "date": "2026-11-19",
-   "action": "Added Co-Sponsor Rep. Lindsey LaPointe"
   },
   {
    "number": "HR 1026",

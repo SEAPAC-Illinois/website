@@ -1,20 +1,90 @@
 {
  "source": "Illinois General Assembly public file repository (https://ftp.ilga.gov/), synced nightly by ILGA. Hearing dates are not in this source.",
- "updated": "2026-12-03T13:48:59.477Z",
+ "updated": "2026-12-04T19:52:49.891Z",
  "general_assemblies": [
   104
  ],
  "scan": "incremental",
- "files_read": 489,
+ "files_read": 198,
  "config": "4e04265a76c4",
  "listing_newest": {
-  "104": "2026-12-02T23:21"
+  "104": "2026-12-03T23:21"
  },
  "counts": {
   "watched": 111,
   "active": 76
  },
  "bills": [
+  {
+   "id": "104-HB4967",
+   "ga": 104,
+   "number": "HB 4967",
+   "title": "CIVIL RIGHTS-DISABILITY",
+   "tags": [
+    "special-ed"
+   ],
+   "platform": [],
+   "sponsors": "Rep. Kevin John Olickal, Michelle Mussman, Janet Yang Rohr, Kelly M. Cassidy, Lindsey LaPointe and Nicolle Grasse",
+   "altsponsors": "",
+   "summary": "Prohibits an otherwise qualified individual with a disability, as defined by the Environmental Barriers Act, from being excluded from participation in, be denied the benefits of, or be subjected to discrimination solely by reason of the individual's disability under any of the following: (i) any program or activity operating inside Illinois and receiving federal financial assistance; (ii) any program or activity receiving federal financial assistance that passes through or is administered by State, county, or local government; (iii) any activity regulated by the State that receives federal...",
+   "synopsis": "Amends the Illinois Civil Rights Act of 2003. Prohibits an otherwise qualified individual with a disability, as defined by the Environmental Barriers Act, from being excluded from participation in, be denied the benefits of, or be subjected to discrimination solely by reason of the individual's disability under any of the following: (i) any program or activity operating inside Illinois and receiving federal financial assistance; (ii) any program or activity receiving federal financial assistance that passes through or is administered by State, county, or local government; (iii) any activity regulated by the State that receives federal financial assistance; or (iv) any program or activity...",
+   "references": [
+    "740 ILCS 23/5"
+   ],
+   "status": "Waiting in the House Rules Committee",
+   "committee": null,
+   "active": true,
+   "last_action": {
+    "date": "2026-12-03",
+    "chamber": "House",
+    "action": "Added Co-Sponsor Rep. Nicolle Grasse"
+   },
+   "recent_actions": [
+    {
+     "date": "2026-12-03",
+     "chamber": "House",
+     "action": "Added Co-Sponsor Rep. Nicolle Grasse"
+    },
+    {
+     "date": "2026-11-19",
+     "chamber": "House",
+     "action": "Added Co-Sponsor Rep. Lindsey LaPointe"
+    },
+    {
+     "date": "2026-11-18",
+     "chamber": "House",
+     "action": "Added Co-Sponsor Rep. Kelly M. Cassidy"
+    },
+    {
+     "date": "2026-04-28",
+     "chamber": "House",
+     "action": "Added Co-Sponsor Rep. Janet Yang Rohr"
+    },
+    {
+     "date": "2026-04-17",
+     "chamber": "House",
+     "action": "Rule 19(a) / Re-referred to Rules Committee"
+    },
+    {
+     "date": "2026-04-10",
+     "chamber": "House",
+     "action": "Held on Calendar Order of Second Reading - Short Debate"
+    },
+    {
+     "date": "2026-04-10",
+     "chamber": "House",
+     "action": "Second Reading - Short Debate"
+    },
+    {
+     "date": "2026-03-27",
+     "chamber": "House",
+     "action": "Placed on Calendar 2nd Reading - Short Debate"
+    }
+   ],
+   "action_count": 18,
+   "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4967&GAID=18&GA=104&DocTypeID=HB&SessionID=114",
+   "first_seen": "2026-10-24"
+  },
   {
    "id": "104-HB5491",
    "ga": 104,
@@ -89,76 +159,6 @@
    "action_count": 55,
    "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5491&GAID=18&GA=104&DocTypeID=HB&SessionID=114",
    "first_seen": "2026-11-19"
-  },
-  {
-   "id": "104-HB4967",
-   "ga": 104,
-   "number": "HB 4967",
-   "title": "CIVIL RIGHTS-DISABILITY",
-   "tags": [
-    "special-ed"
-   ],
-   "platform": [],
-   "sponsors": "Rep. Kevin John Olickal, Michelle Mussman, Janet Yang Rohr, Kelly M. Cassidy and Lindsey LaPointe",
-   "altsponsors": "",
-   "summary": "Prohibits an otherwise qualified individual with a disability, as defined by the Environmental Barriers Act, from being excluded from participation in, be denied the benefits of, or be subjected to discrimination solely by reason of the individual's disability under any of the following: (i) any program or activity operating inside Illinois and receiving federal financial assistance; (ii) any program or activity receiving federal financial assistance that passes through or is administered by State, county, or local government; (iii) any activity regulated by the State that receives federal...",
-   "synopsis": "Amends the Illinois Civil Rights Act of 2003. Prohibits an otherwise qualified individual with a disability, as defined by the Environmental Barriers Act, from being excluded from participation in, be denied the benefits of, or be subjected to discrimination solely by reason of the individual's disability under any of the following: (i) any program or activity operating inside Illinois and receiving federal financial assistance; (ii) any program or activity receiving federal financial assistance that passes through or is administered by State, county, or local government; (iii) any activity regulated by the State that receives federal financial assistance; or (iv) any program or activity...",
-   "references": [
-    "740 ILCS 23/5"
-   ],
-   "status": "Waiting in the House Rules Committee",
-   "committee": null,
-   "active": true,
-   "last_action": {
-    "date": "2026-11-19",
-    "chamber": "House",
-    "action": "Added Co-Sponsor Rep. Lindsey LaPointe"
-   },
-   "recent_actions": [
-    {
-     "date": "2026-11-19",
-     "chamber": "House",
-     "action": "Added Co-Sponsor Rep. Lindsey LaPointe"
-    },
-    {
-     "date": "2026-11-18",
-     "chamber": "House",
-     "action": "Added Co-Sponsor Rep. Kelly M. Cassidy"
-    },
-    {
-     "date": "2026-04-28",
-     "chamber": "House",
-     "action": "Added Co-Sponsor Rep. Janet Yang Rohr"
-    },
-    {
-     "date": "2026-04-17",
-     "chamber": "House",
-     "action": "Rule 19(a) / Re-referred to Rules Committee"
-    },
-    {
-     "date": "2026-04-10",
-     "chamber": "House",
-     "action": "Held on Calendar Order of Second Reading - Short Debate"
-    },
-    {
-     "date": "2026-04-10",
-     "chamber": "House",
-     "action": "Second Reading - Short Debate"
-    },
-    {
-     "date": "2026-03-27",
-     "chamber": "House",
-     "action": "Placed on Calendar 2nd Reading - Short Debate"
-    },
-    {
-     "date": "2026-03-26",
-     "chamber": "House",
-     "action": "Do Pass as Amended / Short Debate Judiciary - Civil Committee; 013-007-000"
-    }
-   ],
-   "action_count": 17,
-   "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4967&GAID=18&GA=104&DocTypeID=HB&SessionID=114",
-   "first_seen": "2026-10-24"
   },
   {
    "id": "104-HR1026",
@@ -7320,6 +7320,16 @@
   }
  ],
  "changes": [
+  {
+   "seen": "2026-12-04T19:52:49.891Z",
+   "bill": "104-HB4967",
+   "number": "HB 4967",
+   "title": "CIVIL RIGHTS-DISABILITY",
+   "kind": "action",
+   "date": "2026-12-03",
+   "chamber": "House",
+   "action": "Added Co-Sponsor Rep. Nicolle Grasse"
+  },
   {
    "seen": "2026-12-03T13:48:59.477Z",
    "bill": "104-HB5491",
