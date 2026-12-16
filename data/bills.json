@@ -1,14 +1,14 @@
 {
  "source": "Illinois General Assembly public file repository (https://ftp.ilga.gov/), synced nightly by ILGA. Hearing dates are not in this source.",
- "updated": "2026-12-04T19:52:49.891Z",
+ "updated": "2026-12-16T20:24:55.777Z",
  "general_assemblies": [
   104
  ],
  "scan": "incremental",
- "files_read": 198,
+ "files_read": 147,
  "config": "4e04265a76c4",
  "listing_newest": {
-  "104": "2026-12-03T23:21"
+  "104": "2026-12-15T23:20"
  },
  "counts": {
   "watched": 111,
@@ -156,7 +156,7 @@
      "action": "Senate Floor Amendment No. 1 Motion to Concur Rules Referred to Education Policy Committee"
     }
    ],
-   "action_count": 55,
+   "action_count": 56,
    "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5491&GAID=18&GA=104&DocTypeID=HB&SessionID=114",
    "first_seen": "2026-11-19"
   },
@@ -7320,6 +7320,16 @@
   }
  ],
  "changes": [
+  {
+   "seen": "2026-12-16T20:24:55.777Z",
+   "bill": "104-HB5491",
+   "number": "HB 5491",
+   "title": "EDUC-QLFD COMMUNITY FOUNDATION",
+   "kind": "action",
+   "date": "2026-12-02",
+   "chamber": "House",
+   "action": "Passed Both Houses"
+  },
   {
    "seen": "2026-12-04T19:52:49.891Z",
    "bill": "104-HB4967",
