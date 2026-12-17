@@ -1,20 +1,95 @@
 {
  "source": "Illinois General Assembly public file repository (https://ftp.ilga.gov/), synced nightly by ILGA. Hearing dates are not in this source.",
- "updated": "2026-12-16T20:24:55.777Z",
+ "updated": "2026-12-17T17:19:36.776Z",
  "general_assemblies": [
   104
  ],
  "scan": "incremental",
- "files_read": 147,
+ "files_read": 22,
  "config": "4e04265a76c4",
  "listing_newest": {
-  "104": "2026-12-15T23:20"
+  "104": "2026-12-16T23:20"
  },
  "counts": {
   "watched": 111,
   "active": 76
  },
  "bills": [
+  {
+   "id": "104-HB5491",
+   "ga": 104,
+   "number": "HB 5491",
+   "title": "EDUC-QLFD COMMUNITY FOUNDATION",
+   "tags": [
+    "special-ed"
+   ],
+   "platform": [],
+   "sponsors": "Rep. Katie Stuart",
+   "altsponsors": "Sen. Meg Loughran Cappel-Chapin Rose-Kimberly A. Lightford and Lakesia Collins",
+   "summary": "Changes the definition of \"qualified community foundation\" to mean a community foundation or similar publicly supported organization that is organized or operating in the State and that (i) for applications submitted before July 1, 2025, substantially complies with the national standards for U.S. community foundations established by the Community Foundations National Standards, (ii) for applications or renewals submitted on or after July 1, 2025 and before July 1, 2026, has received or applied for the Community Foundations National Standards accreditation seal, or (iii) for applications or...",
+   "synopsis": "Amends the Workforce Development through Charitable Loan Repayment Act. Changes the definition of \"qualified community foundation\" to mean a community foundation or similar publicly supported organization that is organized or operating in the State and that (i) for applications submitted before July 1, 2025, substantially complies with the national standards for U.S. community foundations established by the Community Foundations National Standards, (ii) for applications or renewals submitted on or after July 1, 2025 and before July 1, 2026, has received or applied for the Community Foundations National Standards accreditation seal, or (iii) for applications or renewals submitted on or...",
+   "references": [
+    "110 ILCS 998/10-10",
+    "110 ILCS 998/10-10",
+    "110 ILCS 947/5",
+    "110 ILCS 947/5",
+    "105 ILCS 5/21B-70",
+    "105 ILCS 5/24-8.2"
+   ],
+   "status": "On the Governor's desk",
+   "committee": null,
+   "active": true,
+   "last_action": {
+    "date": "2026-12-16",
+    "chamber": "House",
+    "action": "Sent to the Governor"
+   },
+   "recent_actions": [
+    {
+     "date": "2026-12-16",
+     "chamber": "House",
+     "action": "Sent to the Governor"
+    },
+    {
+     "date": "2026-12-02",
+     "chamber": "House",
+     "action": "Passed Both Houses"
+    },
+    {
+     "date": "2026-12-02",
+     "chamber": "House",
+     "action": "3/5 Vote Required"
+    },
+    {
+     "date": "2026-12-02",
+     "chamber": "House",
+     "action": "Senate Floor Amendment No. 2 House Concurs 103-000-000"
+    },
+    {
+     "date": "2026-12-02",
+     "chamber": "House",
+     "action": "Senate Floor Amendment No. 1 House Concurs 103-000-000"
+    },
+    {
+     "date": "2026-12-01",
+     "chamber": "House",
+     "action": "Senate Floor Amendment No. 2 Motion to Concur Recommends Be Adopted Education Policy Committee; 008-000-000"
+    },
+    {
+     "date": "2026-12-01",
+     "chamber": "House",
+     "action": "Senate Floor Amendment No. 1 Motion to Concur Recommends Be Adopted Education Policy Committee; 008-000-000"
+    },
+    {
+     "date": "2026-12-01",
+     "chamber": "House",
+     "action": "Senate Floor Amendment No. 2 Motion to Concur Rules Referred to Education Policy Committee"
+    }
+   ],
+   "action_count": 57,
+   "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5491&GAID=18&GA=104&DocTypeID=HB&SessionID=114",
+   "first_seen": "2026-11-19"
+  },
   {
    "id": "104-HB4967",
    "ga": 104,
@@ -84,81 +159,6 @@
    "action_count": 18,
    "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4967&GAID=18&GA=104&DocTypeID=HB&SessionID=114",
    "first_seen": "2026-10-24"
-  },
-  {
-   "id": "104-HB5491",
-   "ga": 104,
-   "number": "HB 5491",
-   "title": "EDUC-QLFD COMMUNITY FOUNDATION",
-   "tags": [
-    "special-ed"
-   ],
-   "platform": [],
-   "sponsors": "Rep. Katie Stuart",
-   "altsponsors": "Sen. Meg Loughran Cappel-Chapin Rose-Kimberly A. Lightford and Lakesia Collins",
-   "summary": "Changes the definition of \"qualified community foundation\" to mean a community foundation or similar publicly supported organization that is organized or operating in the State and that (i) for applications submitted before July 1, 2025, substantially complies with the national standards for U.S. community foundations established by the Community Foundations National Standards, (ii) for applications or renewals submitted on or after July 1, 2025 and before July 1, 2026, has received or applied for the Community Foundations National Standards accreditation seal, or (iii) for applications or...",
-   "synopsis": "Amends the Workforce Development through Charitable Loan Repayment Act. Changes the definition of \"qualified community foundation\" to mean a community foundation or similar publicly supported organization that is organized or operating in the State and that (i) for applications submitted before July 1, 2025, substantially complies with the national standards for U.S. community foundations established by the Community Foundations National Standards, (ii) for applications or renewals submitted on or after July 1, 2025 and before July 1, 2026, has received or applied for the Community Foundations National Standards accreditation seal, or (iii) for applications or renewals submitted on or...",
-   "references": [
-    "110 ILCS 998/10-10",
-    "110 ILCS 998/10-10",
-    "110 ILCS 947/5",
-    "110 ILCS 947/5",
-    "105 ILCS 5/21B-70",
-    "105 ILCS 5/24-8.2"
-   ],
-   "status": "Passed both houses",
-   "committee": null,
-   "active": true,
-   "last_action": {
-    "date": "2026-12-02",
-    "chamber": "House",
-    "action": "Passed Both Houses"
-   },
-   "recent_actions": [
-    {
-     "date": "2026-12-02",
-     "chamber": "House",
-     "action": "Passed Both Houses"
-    },
-    {
-     "date": "2026-12-02",
-     "chamber": "House",
-     "action": "3/5 Vote Required"
-    },
-    {
-     "date": "2026-12-02",
-     "chamber": "House",
-     "action": "Senate Floor Amendment No. 2 House Concurs 103-000-000"
-    },
-    {
-     "date": "2026-12-02",
-     "chamber": "House",
-     "action": "Senate Floor Amendment No. 1 House Concurs 103-000-000"
-    },
-    {
-     "date": "2026-12-01",
-     "chamber": "House",
-     "action": "Senate Floor Amendment No. 2 Motion to Concur Recommends Be Adopted Education Policy Committee; 008-000-000"
-    },
-    {
-     "date": "2026-12-01",
-     "chamber": "House",
-     "action": "Senate Floor Amendment No. 1 Motion to Concur Recommends Be Adopted Education Policy Committee; 008-000-000"
-    },
-    {
-     "date": "2026-12-01",
-     "chamber": "House",
-     "action": "Senate Floor Amendment No. 2 Motion to Concur Rules Referred to Education Policy Committee"
-    },
-    {
-     "date": "2026-12-01",
-     "chamber": "House",
-     "action": "Senate Floor Amendment No. 1 Motion to Concur Rules Referred to Education Policy Committee"
-    }
-   ],
-   "action_count": 56,
-   "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5491&GAID=18&GA=104&DocTypeID=HB&SessionID=114",
-   "first_seen": "2026-11-19"
   },
   {
    "id": "104-HR1026",
@@ -7320,6 +7320,16 @@
   }
  ],
  "changes": [
+  {
+   "seen": "2026-12-17T17:19:36.776Z",
+   "bill": "104-HB5491",
+   "number": "HB 5491",
+   "title": "EDUC-QLFD COMMUNITY FOUNDATION",
+   "kind": "action",
+   "date": "2026-12-16",
+   "chamber": "House",
+   "action": "Sent to the Governor"
+  },
   {
    "seen": "2026-12-16T20:24:55.777Z",
    "bill": "104-HB5491",
