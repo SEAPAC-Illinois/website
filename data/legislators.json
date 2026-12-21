@@ -635,8 +635,8 @@
    "district_phone": "773-924-4614",
    "email": "rep5information@gmail.com",
    "image": "https://cdn.ilga.gov/assets/img/members/{4858CB21-EEE1-409B-9A4C-FA760BB6905E}.jpg",
-   "last": "Du Buclet",
-   "name": "Kimberly Du Buclet",
+   "last": "du Buclet",
+   "name": "Kimberly du Buclet",
    "page": "https://www.ilga.gov/House/Members/Details/3441",
    "springfield_phone": ""
   },
@@ -1774,5 +1774,5 @@
   }
  },
  "source": "https://data.openstates.org/people/current/il.csv",
- "updated": "2026-10-24"
+ "updated": "2026-12-21"
 }
