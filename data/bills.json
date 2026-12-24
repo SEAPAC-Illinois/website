@@ -1,14 +1,14 @@
 {
  "source": "Illinois General Assembly public file repository (https://ftp.ilga.gov/), synced nightly by ILGA. Hearing dates are not in this source.",
- "updated": "2026-12-17T17:19:36.776Z",
+ "updated": "2026-12-24T17:54:55.143Z",
  "general_assemblies": [
   104
  ],
  "scan": "incremental",
- "files_read": 22,
+ "files_read": 37,
  "config": "4e04265a76c4",
  "listing_newest": {
-  "104": "2026-12-16T23:20"
+  "104": "2026-12-23T23:20"
  },
  "counts": {
   "watched": 111,
@@ -7509,86 +7509,6 @@
    "date": "2026-11-17",
    "chamber": "House",
    "action": "Referred to Rules Committee"
-  },
-  {
-   "seen": "2026-10-24T21:30:40.015Z",
-   "bill": "104-HB4416",
-   "number": "HB 4416",
-   "title": "UNEMPLOYMENT INS-ACADEMICS",
-   "kind": "newly-watched",
-   "date": "2026-04-17",
-   "chamber": "House",
-   "action": "Rule 19(a) / Re-referred to Rules Committee"
-  },
-  {
-   "seen": "2026-10-24T20:34:00.500Z",
-   "bill": "104-HB3353",
-   "number": "HB 3353",
-   "title": "SCH CD-DIETARY ACCOMMODATIONS",
-   "kind": "newly-watched",
-   "date": "2025-03-21",
-   "chamber": "House",
-   "action": "Rule 19(a) / Re-referred to Rules Committee"
-  },
-  {
-   "seen": "2026-10-24T20:34:00.500Z",
-   "bill": "104-SB2522",
-   "number": "SB 2522",
-   "title": "$IEPA-CITY OF MORRIS LANDFILL",
-   "kind": "newly-watched",
-   "date": "2025-03-05",
-   "chamber": "Senate",
-   "action": "Added as Co-Sponsor Sen. Sue Rezin"
-  },
-  {
-   "seen": "2026-10-24T20:29:50.339Z",
-   "bill": "104-HR1026",
-   "number": "HR 1026",
-   "title": "AUDIT-GROW YOUR OWN ILLINOIS",
-   "kind": "newly-watched",
-   "date": "2026-09-09",
-   "chamber": "House",
-   "action": "Filed with the Clerk by Rep. Tony M. McCombie"
-  },
-  {
-   "seen": "2026-10-24T20:29:50.339Z",
-   "bill": "104-HB4967",
-   "number": "HB 4967",
-   "title": "CIVIL RIGHTS-DISABILITY",
-   "kind": "newly-watched",
-   "date": "2026-04-28",
-   "chamber": "House",
-   "action": "Added Co-Sponsor Rep. Janet Yang Rohr"
-  },
-  {
-   "seen": "2026-10-24T20:29:50.339Z",
-   "bill": "104-HB3488",
-   "number": "HB 3488",
-   "title": "SCH CD-WIRELESS COMM DEVICE",
-   "kind": "newly-watched",
-   "date": "2025-03-25",
-   "chamber": "House",
-   "action": "Added Co-Sponsor Rep. Jennifer Gong-Gershowitz"
-  },
-  {
-   "seen": "2026-10-24T20:29:50.339Z",
-   "bill": "104-HB2470",
-   "number": "HB 2470",
-   "title": "HIGHER ED-GROW YOUR OWN TEACHR",
-   "kind": "newly-watched",
-   "date": "2025-03-21",
-   "chamber": "House",
-   "action": "Rule 19(a) / Re-referred to Rules Committee"
-  },
-  {
-   "seen": "2026-10-24T20:29:50.339Z",
-   "bill": "104-HB1148",
-   "number": "HB 1148",
-   "title": "GROW YOUR OWN TEACHER-ISAC",
-   "kind": "newly-watched",
-   "date": "2025-01-15",
-   "chamber": "House",
-   "action": "Added Co-Sponsor Rep. Tony M. McCombie"
   }
  ]
 }
